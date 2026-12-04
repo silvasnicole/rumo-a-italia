@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rumo à Itália 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+/* VOICE: animada mas organizada, ferramenta de uso diário
+   IDEA: um cartão de embarque + caderno de candidaturas
+   PICTURE: o cartão de embarque com contagem, total do 1º ano e progresso
+   COLOUR/TYPE: azzurro italiano dominante, branco, vermelho-tomate de acento; Outfit + Inter
+   LAYOUT: cartão no topo, abas, cards de faculdade em coluna única no celular */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fc,#0c1424);--card:light-dark(#fff,#16213a);--ink:light-dark(#0f1b33,#e8eefb);--mut:light-dark(#5a6a86,#9fb0cf);--az:#1f5fbf;--az2:light-dark(#dce8fb,#1d3360);--red:#e8452c;--ok:#1d8a5b;--line:light-dark(#dbe3f0,#26355a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.1;margin:0}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%}
+button{cursor:pointer;border:0;border-radius:999px;min-height:44px;padding:0 16px;font-weight:600}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:900px;margin:auto;padding:0 max(4vw,14px)}
+.small{font-size:13px;color:var(--mut)}
+.top{background:var(--az);color:#fff;padding:22px 0 64px}
+.top h1{font-size:clamp(30px,6vw,46px);font-weight:800;text-wrap:balance}
+.top p{margin:6px 0 0;opacity:.9}
+.pass{margin-top:-46px;background:var(--card);border-radius:20px;box-shadow:0 12px 30px #0f1b3322;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);overflow:hidden}
+.pass .l{padding:20px 22px;border-right:2px dashed var(--line)}
+.pass .r{padding:20px 22px;background:var(--az2)}
+.big{font-family:Outfit;font-weight:800;font-size:clamp(34px,8vw,52px);line-height:1;white-space:nowrap}
+.lab{font-size:13px;color:var(--mut);margin-bottom:4px}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--ok);border-radius:9px;transition:width .5s}
+@media(max-width:600px){.pass{grid-template-columns:1fr}.pass .l{border-right:0;border-bottom:2px dashed var(--line)}}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:18px 0 6px;position:sticky;top:0;background:var(--bg);z-index:5}
+.tabs button{background:var(--card);border:1px solid var(--line);flex:none}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{padding-bottom:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.card h2{font-size:22px}.card h3{font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.chip{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--az2);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.grid label{font-size:13px;color:var(--mut)}
+.full{grid-column:1/-1}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.cmp{margin:8px 0 14px}.crs{font-size:14px;font-weight:500;margin-top:4px;padding:6px 10px;border-radius:10px;background:var(--az2)}.cmp .nm{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.cmp .nm span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line);margin-top:5px}
+.stk i:nth-child(1){background:var(--az)}.stk i:nth-child(2){background:#4fa3e3}.stk i:nth-child(3){background:var(--red)}
+.key{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut)}.key b{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
+.chk input[type=checkbox]{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--ok)}
+.chk.done .t{text-decoration:line-through;color:var(--mut)}
+.chk .t{flex:1}
+.x{background:none;min-height:32px;padding:0 8px;color:var(--mut)}
+.add{display:flex;gap:8px;margin-top:10px}.add input{flex:1}
+.pri{background:var(--az);color:#fff}.ghost{background:var(--az2)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl .d{font-family:Outfit;font-weight:700;font-size:20px;line-height:1.1;white-space:nowrap}
+.tl .d small{display:block;font:500 13px Inter;color:var(--mut)}
+.late .d{color:var(--red)}.tl .ok{color:var(--mut);text-decoration:line-through}
+.toggle{display:flex;gap:10px;align-items:center}
+.toggle input{width:22px;height:22px;accent-color:var(--az)}
+.st{font-weight:600}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}
+.nov{border:2px solid var(--az)}.nov .it{padding:10px 0;border-bottom:1px solid var(--line)}.nov .it:last-child{border:0}.nov .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.nov .acts button{min-height:36px}
+.fo{list-style:none;padding:0;margin:10px 0 0}.fo li{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.fo li:last-child{border:0}
+.fo input[type=checkbox]{width:26px;height:26px;flex:none;accent-color:var(--ok);margin-top:2px}.fo .n{font-family:Outfit;font-weight:800;font-size:28px;color:var(--az);width:28px;flex:none;line-height:1}
+.fo .q{font-size:13px;font-weight:600;white-space:nowrap}.fo .q.hot{color:var(--red)}.fo .done .tt{text-decoration:line-through;color:var(--mut)}
+.bk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0 50px;border-top:1px solid var(--line)}
+.bk label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--az2);font-weight:600;cursor:pointer}
+.bk input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.save{position:fixed;bottom:14px;right:14px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .3s}.save.on{opacity:.9}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Rumo à Itália 🇮🇹</h1>
+  <p>Inscrições, prazos, documentos e custos num lugar só.</p>
+</div></header>
+<div class="wrap"><section class="pass" id="pass" aria-live="polite"><div class="l">Carregando…</div></section></div>
+<div class="wrap">
+  <nav class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-t="foco">🎯 Foco</button>
+    <button role="tab" data-t="custos">💶 Custos</button>
+    <button role="tab" data-t="facs">🎓 Faculdades</button>
+    <button role="tab" data-t="prazos">📅 Prazos</button>
+    <button role="tab" data-t="docs">📁 Documentos</button>
+    <button role="tab" data-t="dinheiro">💰 Dinheiro</button>
+  </nav>
+  <main id="app"></main>
+  <div class="bk">
+    <span class="small" style="flex-basis:100%">Suas edições ficam salvas só neste navegador. Baixe um backup de vez em quando e use “Restaurar” para levar para outro aparelho.</span>
+    <button class="ghost" id="exp">⬇️ Baixar backup</button>
+    <label>⬆️ Restaurar backup<input type="file" id="imp" accept="application/json,.json"></label>
+  </div>
+</div>
+<div class="save" id="save">Salvo ✓</div>
+
+<script>
+{
+const LS='italia27gh',TABK='italia27gh_tab';
+let S=null,NOV={ultimaPesquisa:'',itens:[]};
+let tab='foco';try{tab=localStorage.getItem(TABK)||'foco'}catch(e){}
+const app=document.getElementById('app'),pass=document.getElementById('pass');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>'€ '+Math.round(n).toLocaleString('pt-BR');
+const brl=n=>'R$ '+Math.round(n*S.cambio).toLocaleString('pt-BR');
+const num=v=>{if(typeof v==='number')return v;const n=parseFloat(String(v).replace(/\./g,'').replace(',','.'));return isNaN(n)?0:n};
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const pd=s=>{const[a,b,c]=String(s).split('-').map(Number);return new Date(a,(b||1)-1,c||1)};
+const fmtD=s=>s?pd(s).toLocaleDateString('pt-BR',{day:'2-digit',month:'short'}).replace('.',''):'—';
+const extrasT=()=>S.extras.reduce((a,e)=>a+num(e.eur),0);
+const taxa=u=>num(S.cidadania?u.taxaUE:u.taxaNaoUE);
+const ano1=u=>taxa(u)+num(u.vidaMes)*12+num(u.inscricao)+extrasT();
+const meses=()=>{const t=today(),p=pd(S.partida);return Math.max(1,(p.getFullYear()-t.getFullYear())*12+p.getMonth()-t.getMonth())};
+
+let timer=null;
+function save(){
+  S.v=Date.now();
+  let ok=true;try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){ok=false}
+  clearTimeout(timer);timer=setTimeout(()=>{const el=document.getElementById('save');el.textContent=ok?'Salvo neste aparelho ✓':'Não deu para salvar: baixe um backup';el.classList.add('on');setTimeout(()=>el.classList.remove('on'),1800)},400);
+}
+
+function renderPass(){
+  const all=[...S.gerais,...S.unis.flatMap(u=>u.docs)],ok=all.filter(d=>d.f).length;
+  const m=meses(),days=Math.ceil((pd(S.partida)-today())/864e5);
+  const best=[...S.unis].sort((a,b)=>ano1(a)-ano1(b))[0];
+  const next=[...(S.prazosGerais||[]).map(p=>({...p,u:'Geral'})),...S.unis.flatMap(u=>u.prazos.map(p=>({...p,u:u.nome})))].filter(p=>!p.f&&p.d).sort((a,b)=>pd(a.d)-pd(b.d))[0];
+  pass.innerHTML=`<div class="l"><div class="lab">Faltam até a partida (${esc(fmtD(S.partida))} ${esc(S.partida.slice(0,4))})</div>
+    <div class="big">${days>0?days:0} dias</div>
+    <div class="small" style="margin-top:6px">${next?`Próximo prazo: <b>${esc(next.t)}</b> · ${esc(next.u)} · ${esc(fmtD(next.d))}`:'Nenhum prazo pendente 🎉'}</div>
+    <div class="lab" style="margin-top:14px">Documentos prontos: ${ok} de ${all.length}</div><div class="bar"><i style="width:${all.length?ok/all.length*100:0}%"></i></div></div>
+  <div class="r">${best?`<div class="lab">1º ano mais em conta: ${esc(best.nome)}</div><div class="big" style="font-size:clamp(28px,6vw,40px)">${brl(ano1(best))}</div>
+    <div class="small">${eur(ano1(best))} · guardar ~${brl(ano1(best)/m)}/mês por ${m} meses</div>`:''}
+    <label class="toggle" style="margin-top:14px"><input type="checkbox" id="cid" ${S.cidadania?'checked':''}> <span>Simular com cidadania italiana</span></label></div>`;
+}
+
+const pendNov=()=>(NOV.itens||[]).filter(n=>!(S.novVistas||[]).includes(n.id));
+function vNov(){
+  const N=pendNov();
+  const last=NOV.ultimaPesquisa?`<p class="small" style="margin:4px 0 0">Pesquisa automática: ${esc(NOV.ultimaPesquisa)} · roda toda segunda-feira.</p>`:'';
+  if(!N.length)return last?`<div style="padding:4px 2px">${last}</div>`:'';
+  const uN=id=>id==='geral'?'Geral':(S.unis.find(u=>u.id===id)||{}).nome||id;
+  const lbl={campo:'Mudar valor',prazo:'Novo prazo',info:'Aviso'};
+  return `<div class="card nov"><div class="row"><h2>Novidades</h2><span class="chip">${N.length}</span></div>${last}
+  ${N.map(n=>`<div class="it"><div><b>${esc(uN(n.uni))}</b> · <span class="small">${esc(lbl[n.tipo]||'Aviso')}${n.data?' · '+esc(n.data):''}</span></div>
+  <div>${esc(n.texto)}</div>${n.tipo==='campo'?`<div class="small">${esc(n.campo)}: ${esc((S.unis.find(u=>u.id===n.uni)||{})[n.campo])} → <b>${esc(n.valor)}</b></div>`:''}${n.tipo==='prazo'?`<div class="small">Data: ${esc(fmtD(n.valor))} ${esc(String(n.valor||'').slice(0,4))}</div>`:''}
+  ${/^https:\/\//.test(n.fonte||'')?`<div class="small"><a href="${esc(n.fonte)}" target="_blank" rel="noopener">Ver fonte ↗</a></div>`:''}
+  <div class="acts"><button class="pri" data-na="${esc(n.id)}">${n.tipo==='info'?'Anotar na faculdade':'Aplicar'}</button><button class="ghost" data-ni="${esc(n.id)}">Ignorar</button></div></div>`).join('')}</div>`;
+}
+function aplicarNov(n){
+  const u=S.unis.find(x=>x.id===n.uni);
+  if(n.tipo==='campo'&&u&&n.campo)u[n.campo]=/taxa|vida|insc/.test(n.campo)?num(n.valor):n.valor;
+  else if(n.tipo==='prazo'){const p={t:n.texto,d:n.valor||'',f:false};if(u)u.prazos.push(p);else(S.prazosGerais=S.prazosGerais||[]).push(p)}
+  else if(u)u.notas=(u.notas?u.notas+' ':'')+'['+(n.data||'')+'] '+n.texto;
+}
+const marcarVista=id=>{(S.novVistas=S.novVistas||[]).push(id)};
+
+function vFoco(){
+  const t=today();
+  const all=[...(S.prazosGerais||[]).map((p,j)=>({...p,u:'Geral',k:'g'+j})),...S.unis.flatMap((u,i)=>u.prazos.map((p,j)=>({...p,u:u.nome,k:i+'.'+j})))];
+  const top=all.filter(p=>!p.f&&p.d).sort((a,b)=>pd(a.d)-pd(b.d)).slice(0,3),feitos=all.filter(p=>p.f).length;
+  const quando=d=>{const n=Math.round((pd(d)-t)/864e5);return n<0?`atrasado há ${-n} dia${n<-1?'s':''}`:n===0?'hoje':n===1?'amanhã':`em ${n} dias`};
+  const T=S.tarefas||[],abertas=T.map((x,i)=>({...x,i})).filter(x=>!x.f),ok=T.map((x,i)=>({...x,i})).filter(x=>x.f);
+  return `<div class="card"><h2>Só isto agora</h2><p class="small">Os 3 prazos mais próximos. O resto pode esperar — marque um e o próximo aparece.</p>
+  <ul class="fo">${top.map((p,n)=>{const hot=pd(p.d)-t<15*864e5;return `<li><span class="n">${n+1}</span><input type="checkbox" aria-label="Feito" ${p.k[0]==='g'?`data-pg="${p.k.slice(1)}"`:`data-up="${p.k}"`}><div style="flex:1"><div class="tt"><b>${esc(p.t)}</b></div><div class="small">${esc(p.u)} · ${esc(fmtD(p.d))} ${esc(p.d.slice(0,4))} · <span class="q ${hot?'hot':''}">${quando(p.d)}</span></div></div></li>`}).join('')||'<li>Nenhum prazo pendente 🎉</li>'}</ul>
+  <div class="lab" style="margin-top:10px">${feitos} de ${all.length} prazos concluídos</div><div class="bar"><i style="width:${all.length?feitos/all.length*100:0}%"></i></div></div>
+  <div class="card"><div class="row"><h3>Minhas tarefas da semana</h3><span class="chip">${abertas.length} abertas</span></div>
+  <p class="small">Coisas pequenas e concretas (ex.: "pedir histórico na secretaria"). Tente manter até 5.</p>
+  <ul class="fo">${abertas.map(x=>`<li><input type="checkbox" data-tf="${x.i}" aria-label="Feito"><div style="flex:1" class="tt">${esc(x.t)}</div><button class="x" data-tx="${x.i}" aria-label="Remover">✕</button></li>`).join('')||'<li class="small">Nada aqui ainda.</li>'}</ul>
+  ${abertas.length>5?'<p class="small" style="color:var(--red)">Mais de 5 abertas: escolha as que importam esta semana.</p>':''}
+  <form class="add" data-add="tarefa"><input name="t" placeholder="Nova tarefa"><button class="pri">+</button></form>
+  ${ok.length?`<details style="margin-top:12px"><summary class="chip">✅ Feitas (${ok.length})</summary><ul class="fo">${ok.map(x=>`<li class="done"><input type="checkbox" data-tf="${x.i}" checked aria-label="Desfazer"><div style="flex:1" class="tt">${esc(x.t)}</div></li>`).join('')}</ul><button class="ghost" data-tclr="1">Limpar feitas</button></details>`:''}</div>`;
+}
+
+function vCustos(){
+  const max=Math.max(...S.unis.map(ano1),1);
+  return `<div class="card"><h2>Quanto custa o 1º ano</h2>
+  <p class="small">Taxa ${S.cidadania?'com cidadania (UE)':'sem cidadania (não-UE)'} + 12 meses de custo de vida + custos de mudança. Câmbio €1 = R$ ${esc(String(S.cambio).replace('.',','))} (PTAX/Banco Central, ${esc(S.cambioData)} — atualiza sozinho toda segunda).</p>
+  <div class="key"><span><b style="background:var(--az)"></b>Taxa da faculdade</span><span><b style="background:#4fa3e3"></b>Custo de vida</span><span><b style="background:var(--red)"></b>Mudança</span></div>
+  ${S.unis.map(u=>{const t=taxa(u)+num(u.inscricao),v=num(u.vidaMes)*12,x=extrasT(),T=t+v+x;
+    return `<div class="cmp"><div class="nm"><span>${esc(u.nome)} · ${esc(u.cidade)}</span><span>${brl(T)}</span></div>
+    <div class="stk" style="width:${T/max*100}%"><i style="width:${t/T*100}%"></i><i style="width:${v/T*100}%"></i><i style="width:${x/T*100}%"></i></div>
+    <div class="small">${eur(t)} taxa · ${eur(v)} vida (${eur(num(u.vidaMes))}/mês) · ${eur(x)} mudança · total ${eur(T)}</div><div class="crs">🎓 ${esc(u.curso)}</div></div>`}).join('')}
+  <p class="small">Valores de taxa vêm dos sites oficiais e portais de cursos (ver notas de cada faculdade); custos de vida e de mudança são estimativas, ajuste à vontade.</p></div>
+  <div class="card"><h3>Custos de mudança (pagos uma vez)</h3>
+  ${S.extras.map((e,i)=>`<div class="chk"><span class="t">${esc(e.t)}</span><input data-ex="${i}" inputmode="decimal" value="${esc(e.eur)}" style="width:100px;text-align:right"><button class="x" data-dx="${i}" aria-label="Remover">✕</button></div>`).join('')}
+  <div class="row" style="margin-top:8px"><b>Total</b><b>${eur(extrasT())} · ${brl(extrasT())}</b></div>
+  <form class="add" data-add="extra"><input name="t" placeholder="Novo custo (ex.: móveis)"><input name="v" inputmode="decimal" placeholder="€" style="max-width:90px"><button class="pri">+</button></form></div>
+  <div class="card"><h3>Data da partida</h3><input type="date" id="partida" value="${esc(S.partida)}" style="max-width:220px;margin-top:8px"></div>`;
+}
+
+function vFacs(){
+  const F=[['nome','Nome'],['cidade','Cidade'],['curso','Curso','full'],['status','Status'],['link','Link oficial'],['taxaNaoUE','Taxa/ano sem cidadania (€)'],['taxaUE','Taxa/ano com cidadania (€)'],['vidaMes','Custo de vida/mês (€)'],['inscricao','Taxa de inscrição (€)'],['notas','Anotações','full']];
+  const ST=['Pesquisando','Montando portfólio','Juntando documentos','Candidatura enviada','Aprovada! 🎉','Matriculada','Desisti'];
+  return S.unis.map((u,i)=>`<div class="card"><div class="row"><div><h2>${esc(u.nome)}</h2><div class="small">${esc(u.cidade)} · ${esc(u.curso)}</div></div><span class="chip st">${esc(u.status)}</span></div>
+  <p style="margin:12px 0 0">${esc(u.notas)}</p>
+  ${/^https:\/\//.test(u.link)?`<p class="small"><a href="${esc(u.link)}" target="_blank" rel="noopener">Abrir site oficial ↗</a></p>`:''}
+  <h3 style="margin-top:14px">Documentos desta faculdade</h3>
+  ${u.docs.map((d,j)=>`<label class="chk ${d.f?'done':''}"><input type="checkbox" data-ud="${i}.${j}" ${d.f?'checked':''}><span class="t">${esc(d.t)}</span><button class="x" data-udx="${i}.${j}" aria-label="Remover">✕</button></label>`).join('')}
+  <form class="add" data-add="udoc" data-i="${i}"><input name="t" placeholder="Novo documento"><button class="pri">+</button></form>
+  <h3 style="margin-top:14px">Prazos</h3>
+  ${u.prazos.map((p,j)=>`<div class="chk ${p.f?'done':''}"><input type="checkbox" data-up="${i}.${j}" ${p.f?'checked':''}><span class="t">${esc(p.t)}</span><input type="date" data-upd="${i}.${j}" value="${esc(p.d)}" style="width:150px"><button class="x" data-upx="${i}.${j}" aria-label="Remover">✕</button></div>`).join('')}
+  <form class="add" data-add="uprazo" data-i="${i}"><input name="t" placeholder="Novo prazo"><input name="d" type="date" style="max-width:160px"><button class="pri">+</button></form>
+  <details style="margin-top:14px"><summary class="chip">✏️ Editar dados e valores</summary><div class="grid">
+  ${F.map(([k,l,c])=>`<div class="${c||''}"><label>${l}${k==='status'?`<select data-uf="${i}.${k}">${ST.map(s=>`<option ${s===u.status?'selected':''}>${s}</option>`).join('')}</select>`:k==='notas'?`<textarea rows="4" data-uf="${i}.${k}">${esc(u[k])}</textarea>`:`<input data-uf="${i}.${k}" value="${esc(u[k])}" ${/taxa|vida|insc/.test(k)?'inputmode="decimal"':''}>`}</label></div>`).join('')}
+  <div class="full"><button class="ghost" data-del="${i}">Remover esta faculdade</button></div></div></details></div>`).join('')
+  +`<div class="card"><h3>Adicionar faculdade</h3><form class="add" data-add="uni"><input name="t" placeholder="Ex.: Politecnico di Milano"><button class="pri">Adicionar</button></form></div>`;
+}
+
+function vPrazos(){
+  const t=today(),L=[...(S.prazosGerais||[]).map((p,j)=>({...p,u:'Geral',k:'g'+j})),...S.unis.flatMap((u,i)=>u.prazos.map((p,j)=>({...p,u:u.nome,k:i+'.'+j})))].sort((a,b)=>(a.d?pd(a.d):9e15)-(b.d?pd(b.d):9e15));
+  return `<div class="card"><h2>Linha do tempo</h2><p class="small">Datas marcadas "confirmar" são baseadas no ciclo de 2026 — olhe o edital de 2027/28 quando sair.</p><ul class="tl">
+  ${L.map(p=>{const late=!p.f&&p.d&&pd(p.d)<t;return `<li class="${late?'late':''}"><div class="d">${esc(fmtD(p.d))}<small>${esc(p.d?p.d.slice(0,4):'')}${late?' · atrasado':''}</small></div>
+  <label class="chk" style="border:0;padding:0"><input type="checkbox" ${p.k[0]==='g'?`data-pg="${p.k.slice(1)}"`:`data-up="${p.k}"`} ${p.f?'checked':''}><span class="t ${p.f?'ok':''}"><b>${esc(p.u)}</b> · ${esc(p.t)}</span></label></li>`}).join('')||'<li>Sem prazos ainda.</li>'}</ul></div>`;
+}
+
+function vDocs(){
+  const ok=S.gerais.filter(d=>d.f).length;
+  return `<div class="card"><div class="row"><h2>Documentos gerais</h2><span class="chip">${ok}/${S.gerais.length}</span></div>
+  <p class="small">Valem para qualquer faculdade. Com cidadania italiana, visto, Universitaly e permesso di soggiorno saem da lista.</p>
+  ${S.gerais.map((d,i)=>`<label class="chk ${d.f?'done':''}"><input type="checkbox" data-g="${i}" ${d.f?'checked':''}><span class="t">${esc(d.t)}</span><button class="x" data-gx="${i}" aria-label="Remover">✕</button></label>`).join('')}
+  <form class="add" data-add="geral"><input name="t" placeholder="Novo documento"><button class="pri">+</button></form></div>`;
+}
+
+function vDinheiro(){
+  const R=S.reservas||[],C=S.cenarios||[];
+  const toBRL=r=>num(r.v)*(r.m==='USD'?num(S.dolar):r.m==='EUR'?num(S.cambio):1);
+  const tot=R.reduce((a,r)=>a+toBRL(r),0);
+  const t=today(),dv=pd(S.dataVisto||'2027-06-30');
+  const mv=Math.max(1,(dv.getFullYear()-t.getFullYear())*12+dv.getMonth()-t.getMonth());
+  const rs=n=>'R$ '+Math.round(n).toLocaleString('pt-BR');
+  return `<div class="card"><div class="lab">Quanto já juntei</div><div class="big">${rs(tot)}</div>
+  <div class="small" style="margin:6px 0 8px">${eur(tot/S.cambio)} · dólar a R$ ${esc(String(S.dolar).replace('.',','))} (${esc(S.dolarData||'')}) · estes valores ficam só neste aparelho, nunca vão para o GitHub.</div>
+  ${R.map((r,i)=>`<div class="chk"><input data-rt="${i}" value="${esc(r.t)}" style="flex:1"><select data-rm="${i}" style="width:84px">${['BRL','USD','EUR'].map(m=>`<option ${m===r.m?'selected':''}>${m}</option>`).join('')}</select><input data-rv="${i}" inputmode="decimal" value="${esc(r.v)}" style="width:100px;text-align:right"><button class="x" data-rx="${i}" aria-label="Remover">✕</button></div>`).join('')}
+  <form class="add" data-add="reserva"><input name="t" placeholder="Nova reserva (ex.: Nomad, Wise)"><button class="pri">+</button></form>
+  <p class="small">Para o visto, o consulado pede saldo disponível em conta: investimentos podem precisar ser resgatados antes — confirme.</p></div>
+  <div class="card"><h2>Meta por cenário</h2><p class="small">Quanto ter pronto até <input type="date" id="dataVisto" value="${esc(S.dataVisto||'2027-06-30')}" style="width:160px;display:inline-block;padding:4px 8px"> (pedido do visto) · ${mv} meses</p>
+  ${C.map((c,i)=>{const meta=num(c.eur)*S.cambio,p=Math.min(100,meta?tot/meta*100:0),f=Math.max(0,meta-tot);return `<div class="cmp"><div class="nm"><span>${esc(c.nome)}</span><span>${rs(meta)}</span></div><div class="bar"><i style="width:${p}%"></i></div><div class="small">${Math.round(p)}% · faltam ${rs(f)} · guardar ~${rs(f/mv)}/mês · meta € <input data-ce="${i}" inputmode="decimal" value="${esc(c.eur)}" style="width:90px;display:inline-block;padding:2px 6px"></div><div class="crs">${esc(c.desc)}</div></div>`}).join('')}</div>
+  <div class="card"><h3>Regras que valem pra todos</h3><p class="small">• Visto de estudo: mostrar pelo menos €10.179,85 por ano disponíveis.<br>• DSU (bolsa regional por renda): para quem mora fora, a partir de €7.171,11/ano; ISEE parificato abaixo de €28.339,88. A 1ª parcela costuma cair só em dezembro.<br>• Mudança: valores da aba Custos (${eur(extrasT())}).</p></div>`;
+}
+
+function render(){
+  renderPass();
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+  app.innerHTML=vNov()+({foco:vFoco,custos:vCustos,facs:vFacs,prazos:vPrazos,docs:vDocs,dinheiro:vDinheiro}[tab]||vFoco)();
+}
+const ij=s=>s.split('.').map(Number);
+
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!S)return;tab=b.dataset.t;try{localStorage.setItem(TABK,tab)}catch(_){}render()});
+document.body.addEventListener('change',e=>{
+  if(!S)return;const d=e.target.dataset;let k;
+  if(e.target.id==='imp')return;
+  if(e.target.id==='cid')S.cidadania=e.target.checked;
+  else if(e.target.id==='partida')S.partida=e.target.value||S.partida;
+  else if(e.target.id==='dataVisto')S.dataVisto=e.target.value||S.dataVisto;
+  else if(d.rt!=null)S.reservas[+d.rt].t=e.target.value;
+  else if(d.rm!=null)S.reservas[+d.rm].m=e.target.value;
+  else if(d.rv!=null)S.reservas[+d.rv].v=num(e.target.value);
+  else if(d.ce!=null)S.cenarios[+d.ce].eur=num(e.target.value);
+  else if(d.ex!=null)S.extras[+d.ex].eur=num(e.target.value);
+  else if(d.tf!=null)S.tarefas[+d.tf].f=e.target.checked;
+  else if(d.g!=null)S.gerais[+d.g].f=e.target.checked;
+  else if(d.pg!=null)S.prazosGerais[+d.pg].f=e.target.checked;
+  else if(d.ud){k=ij(d.ud);S.unis[k[0]].docs[k[1]].f=e.target.checked}
+  else if(d.up){k=ij(d.up);S.unis[k[0]].prazos[k[1]].f=e.target.checked}
+  else if(d.upd){k=ij(d.upd);S.unis[k[0]].prazos[k[1]].d=e.target.value}
+  else if(d.uf){const[i,f]=d.uf.split('.');S.unis[+i][f]=/taxa|vida|insc/.test(f)?num(e.target.value):e.target.value}
+  else return;
+  save();render();
+});
+document.body.addEventListener('click',e=>{
+  if(!S)return;const d=e.target.dataset;let k;
+  if(d.na!=null){const n=(NOV.itens||[]).find(x=>x.id===d.na);if(n)aplicarNov(n);marcarVista(d.na)}
+  else if(d.ni!=null)marcarVista(d.ni);
+  else if(d.tx!=null)S.tarefas.splice(+d.tx,1);
+  else if(d.tclr!=null)S.tarefas=S.tarefas.filter(x=>!x.f);
+  else if(d.dx!=null)S.extras.splice(+d.dx,1);
+  else if(d.gx!=null)S.gerais.splice(+d.gx,1);
+  else if(d.rx!=null)S.reservas.splice(+d.rx,1);
+  else if(d.udx){k=ij(d.udx);S.unis[k[0]].docs.splice(k[1],1)}
+  else if(d.upx){k=ij(d.upx);S.unis[k[0]].prazos.splice(k[1],1)}
+  else if(d.del!=null){if(e.target.dataset.sure){S.unis.splice(+d.del,1)}else{e.target.dataset.sure=1;e.target.textContent='Toque de novo para confirmar';return}}
+  else return;
+  e.preventDefault();save();render();
+});
+document.body.addEventListener('submit',e=>{
+  e.preventDefault();if(!S)return;const f=e.target,t=f.t.value.trim(),a=f.dataset.add,i=+f.dataset.i;if(!t)return;
+  if(a==='extra')S.extras.push({t,eur:num(f.v.value)});
+  if(a==='geral')S.gerais.push({t,f:false});
+  if(a==='tarefa')(S.tarefas=S.tarefas||[]).push({t,f:false});
+  if(a==='reserva')(S.reservas=S.reservas||[]).push({t,m:'BRL',v:0});
+  if(a==='udoc')S.unis[i].docs.push({t,f:false});
+  if(a==='uprazo')S.unis[i].prazos.push({t,d:f.d.value,f:false});
+  if(a==='uni'){S.unis.push({id:'u'+Date.now(),nome:t,cidade:'',curso:'',status:'Pesquisando',taxaNaoUE:0,taxaUE:0,vidaMes:900,inscricao:0,link:'',notas:'',prazos:[],docs:[]});tab='facs'}
+  save();render();
+});
+
+document.getElementById('exp').addEventListener('click',()=>{
+  if(!S)return;const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);
+  const d=new Date();a.download=`rumo-italia-backup-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+});
+document.getElementById('imp').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{const o=JSON.parse(await f.text());if(!o||!Array.isArray(o.unis))throw new Error('arquivo sem faculdades');
+    const c={cambio:S.cambio,cambioData:S.cambioData,dolar:S.dolar,dolarData:S.dolarData};
+    S=Object.assign(o,c);save();render();const el=document.getElementById('save');el.textContent='Backup restaurado ✓';
+  }catch(err){const el=document.getElementById('save');el.textContent='Não consegui ler esse arquivo';el.classList.add('on');setTimeout(()=>el.classList.remove('on'),2500)}
+  e.target.value='';
+});
+
+(async()=>{
+  const get=async p=>{const r=await fetch(p+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()};
+  let base=null,cam=null;
+  try{base=await get('data/base.json')}catch(e){}
+  try{cam=await get('data/cambio.json')}catch(e){}
+  try{NOV=await get('data/novidades.json')}catch(e){}
+  try{const l=localStorage.getItem(LS);if(l)S=JSON.parse(l)}catch(e){}
+  if(!S&&base)S=base;
+  if(!S){pass.innerHTML='<div class="l">Não consegui carregar os dados. Abra pelo endereço do GitHub Pages (não direto do arquivo).</div>';return}
+  if(cam){S.cambio=cam.eur||S.cambio;S.cambioData=cam.eurData||S.cambioData;S.dolar=cam.usd||S.dolar;S.dolarData=cam.usdData||S.dolarData}
+  render();
+})();
+}
+</script></body></html>

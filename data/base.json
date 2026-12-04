@@ -1,0 +1,609 @@
+{
+ "cambio": 6.1,
+ "cambioData": "09/11/2026",
+ "cidadania": false,
+ "partida": "2027-10-01",
+ "unis": [
+  {
+   "id": "naba",
+   "nome": "NABA",
+   "cidade": "Milão",
+   "curso": "BA Fashion Design (3 anos, em inglês ou italiano)",
+   "status": "Montando portfólio",
+   "taxaNaoUE": 22750,
+   "taxaUE": 8500,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://www.naba.it/en/undergraduate-application/tuition-fees",
+   "notas": "Não-UE: €22.750/ano, valor único para todos os BAs (out/2027). Com cidadania (residente UE), a taxa vai por faixa de renda familiar: de €8.500 (até €45 mil/ano) a €21.900. Sobe 2% no 2º ano e 2,5% no 3º. Custo de vida em Milão: ~€850–1.450/mês. Tem bolsas internacionais parciais (edital próprio).",
+   "prazos": [
+    {
+     "t": "Fechar portfólio de desenhos",
+     "d": "2027-02-28",
+     "f": false
+    },
+    {
+     "t": "Enviar candidatura + portfólio (confirmar data com a NABA)",
+     "d": "2027-03-31",
+     "f": false
+    },
+    {
+     "t": "Edital de bolsas internacionais (confirmar)",
+     "d": "2027-04-30",
+     "f": false
+    },
+    {
+     "t": "Pré-inscrição no Universitaly p/ visto (se sem cidadania)",
+     "d": "2027-06-30",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Portfólio de desenhos",
+     "f": false
+    },
+    {
+     "t": "Certificado de inglês (ou italiano)",
+     "f": false
+    },
+    {
+     "t": "Carta de motivação",
+     "f": false
+    },
+    {
+     "t": "Histórico e diploma do ensino médio",
+     "f": true
+    }
+   ]
+  },
+  {
+   "id": "unimc",
+   "nome": "Univ. de Macerata",
+   "cidade": "Macerata",
+   "curso": "IECoLS – Direito internacional, europeu e comparado (LLB em inglês, 3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 156,
+   "taxaUE": 1600,
+   "vidaMes": 750,
+   "inscricao": 0,
+   "link": "https://apply.unimc.it/courses/course/18",
+   "notas": "Taxa máxima ~€1.600/ano. Quem mora fora da Itália pode pedir redução: €156 (países fora da OCDE) ou €807 (OCDE). O Brasil não é membro da OCDE, então deve cair em €156 — confirmar com a UniMC. Bolsas UniMC de €10.000 + isenção total para os melhores candidatos internacionais. Exige inglês B1. Custo de vida: ~€600–900/mês.",
+   "prazos": [
+    {
+     "t": "Pré-admissão em apply.unimc.it (abre no outono, vai até a primavera)",
+     "d": "2027-03-31",
+     "f": false
+    },
+    {
+     "t": "Edital de bolsas UniMC 2027/28 (confirmar)",
+     "d": "2027-04-30",
+     "f": false
+    },
+    {
+     "t": "Pré-inscrição Universitaly p/ visto (se sem cidadania)",
+     "d": "2027-06-30",
+     "f": false
+    },
+    {
+     "t": "Matrícula (15/jul a 31/out)",
+     "d": "2027-10-31",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Certificado de inglês B1 ou mais",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    },
+    {
+     "t": "Histórico da Positivo (créditos de Direito)",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "torv",
+   "nome": "Tor Vergata",
+   "cidade": "Roma",
+   "curso": "Global Governance (BA em inglês) — confirmar se é o curso que você quer",
+   "status": "Pesquisando",
+   "taxaNaoUE": 4500,
+   "taxaUE": 4500,
+   "vidaMes": 1100,
+   "inscricao": 0,
+   "link": "https://economia.uniroma2.it/ba/globalgovernance/",
+   "notas": "Taxa calculada pela renda familiar (ISEE parificado). Portais de cursos indicam €4.500–9.000/ano para Global Governance — confirmar no guia 2027/28. Seleção em várias rodadas (em 2026: fev, abr e jun); vagas separadas para quem precisa de visto. Custo de vida em Roma é estimativa — ajuste.",
+   "prazos": [
+    {
+     "t": "2ª rodada de seleção (em 2026 foi 12/fev — confirmar)",
+     "d": "2027-02-12",
+     "f": false
+    },
+    {
+     "t": "3ª rodada (em 2026 foi 16/abr — confirmar)",
+     "d": "2027-04-16",
+     "f": false
+    },
+    {
+     "t": "Pedir ISEE parificato (reduz a taxa)",
+     "d": "2027-09-30",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Certificado de inglês",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    },
+    {
+     "t": "Documentos de renda da família (ISEE parificato)",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "polimi",
+   "nome": "Politecnico di Milano",
+   "cidade": "Milão",
+   "curso": "Design della Moda (laurea pública, 3 anos, em italiano, campus Bovisa)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 3943,
+   "taxaUE": 3943,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://www.polimi.it/formazione/corsi-di-laurea/dettaglio-corso/design-della-moda",
+   "notas": "Universidade pública: 1ª parcela de €880,04 na matrícula; o total vai até €3.943/ano (valor máximo, sem ISEE) e cai bastante com ISEE baixo. Admissão pelo teste TOLD + certificado de inglês; o curso é em italiano. Um dos mais concorridos e com mais nome em design.",
+   "prazos": [
+    {
+     "t": "Teste de admissão TOLD (confirmar sessões no edital 2027/28)",
+     "d": "2027-04-15",
+     "f": false
+    },
+    {
+     "t": "Pré-inscrição Universitaly p/ visto (se sem cidadania)",
+     "d": "2027-06-30",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Certificado de inglês",
+     "f": false
+    },
+    {
+     "t": "Certificado de italiano",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "iuav",
+   "nome": "IUAV",
+   "cidade": "Veneza",
+   "curso": "Design della moda e Arti multimediali (laurea pública, 3 anos, em italiano)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 3014,
+   "taxaUE": 3014,
+   "vidaMes": 1000,
+   "inscricao": 0,
+   "link": "https://www.iuav.it/en/didattica/lauree-triennali/design-della-moda-e-arti-multimediali",
+   "notas": "Pública. Em 2026/27 a taxa foi €3.014,18/ano em 3 parcelas, com descontos por ISEE (até €30 mil e até €60 mil). Admissão: teste online + entrevista presencial. Currículos: Design della moda, Comunicação e novas mídias da moda, Design de materiais. Custo de vida em Veneza é estimativa.",
+   "prazos": [
+    {
+     "t": "Edital de admissão (o de 2026/27 saiu em janeiro — confirmar)",
+     "d": "2027-03-31",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Certificado de italiano",
+     "f": false
+    },
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "polimoda",
+   "nome": "Polimoda",
+   "cidade": "Florença",
+   "curso": "Fashion Design Undergraduate (4 anos, em inglês)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 18000,
+   "taxaUE": 18000,
+   "vidaMes": 1000,
+   "inscricao": 0,
+   "link": "https://www.polimoda.com/courses/fashion-design",
+   "notas": "Privada: €18.000/ano, mesmo valor para UE e não-UE. Curso de 4 anos. Oferece bolsas integrais e parciais (em 2026 as inscrições foram até 5/abr). Custo de vida em Florença é estimativa.",
+   "prazos": [
+    {
+     "t": "Bolsas Polimoda (em 2026: até 5/abr — confirmar)",
+     "d": "2027-04-05",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Certificado de inglês",
+     "f": false
+    },
+    {
+     "t": "Carta de motivação",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "marangoni",
+   "nome": "Istituto Marangoni",
+   "cidade": "Milão",
+   "curso": "Fashion Design & Accessories (3 anos, it/en, diploma reconhecido pelo MUR)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 29800,
+   "taxaUE": 26550,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://www.istitutomarangoni.com/it/course-741",
+   "notas": "Privada e a mais cara da lista: taxa de inscrição de €4.000 (cobrada todo ano) + mensalidade anual de €25.800 (não-UE) ou €22.550 (UE). Valores somados aqui. Também tem sede em Florença.",
+   "prazos": [],
+   "docs": [
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Certificado de inglês",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "ied",
+   "nome": "IED",
+   "cidade": "Milão",
+   "curso": "Fashion Design (diploma acadêmico de 1º nível, 3 anos, it/en, início out/2027)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 18900,
+   "taxaUE": 9200,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://www.ied.edu/milan/fashion-school/undergraduate-courses/fashion-design/MBA1980E",
+   "notas": "Privada. Não-UE: €2.500 de inscrição + €16.400 = €18.900/ano. Com cidadania/UE: por faixa de renda, a partir de €9.200/ano. Mesmo curso em Florença, Roma e Turim (mesma tabela de preços).",
+   "prazos": [],
+   "docs": [
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Certificado de inglês ou italiano",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "domus",
+   "nome": "Domus Academy",
+   "cidade": "Milão",
+   "curso": "BA na área de Fashion (3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 16800,
+   "taxaUE": 12800,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://www.domusacademy.com/fees-scholarships/",
+   "notas": "Privada. 2026/27: €16.800/ano não-UE e €12.800 UE (já inclui €3.000 de pré-matrícula). Confirmar quais BAs de moda estão abertos.",
+   "prazos": [],
+   "docs": [
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Certificado de inglês",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "abamc",
+   "nome": "Accademia di Belle Arti",
+   "cidade": "Macerata",
+   "curso": "Fashion Design (triênio de 1º nível, em italiano) — tem também mestrado em Fashion & Textile Design",
+   "status": "Pesquisando",
+   "taxaNaoUE": 1500,
+   "taxaUE": 1500,
+   "vidaMes": 750,
+   "inscricao": 0,
+   "link": "https://www.abamc.it",
+   "notas": "Academia pública na mesma cidade da UniMC. Tem graduação em Fashion Design, mestrado em Fashion & Textile Design e um master de calçados com a Santoni. ATENÇÃO: a taxa de €1.500 é só um marcador — não achei o valor oficial; confira no Manifesto degli studi. Em 2025 as provas de avaliação foram no fim de setembro.",
+   "prazos": [
+    {
+     "t": "Provas de avaliação (em 2025: 26–29/set — confirmar)",
+     "d": "2027-09-27",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "Certificado de italiano",
+     "f": false
+    },
+    {
+     "t": "Portfólio",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "comma",
+   "nome": "Cattolica (COMMA)",
+   "cidade": "Milão",
+   "curso": "Communication Management – comunicação em moda, comida e indústrias criativas (BSc em inglês, 3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 9350,
+   "taxaUE": 9350,
+   "vidaMes": 1150,
+   "inscricao": 0,
+   "link": "https://international.unicatt.it/ucscinternational-undergraduate-programs-communication-management",
+   "notas": "Privada, mas bem mais barata que as escolas de moda: €9.350/ano (guia 2026/27). Pedindo a UCSC International Scholarship junto com a inscrição, cai para €5.600/ano. Turma de ~75 alunos, maioria internacional. Exige IELTS Academic 6.0+ (ou TOEFL iBT 84) JÁ NA INSCRIÇÃO — sem certificado, a candidatura é rejeitada. Duolingo não aceito.",
+   "prazos": [
+    {
+     "t": "Inscrição + pedido da bolsa UCSC International (2027/28: até 17/fev)",
+     "d": "2027-02-17",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "IELTS Academic 6.0+",
+     "f": false
+    },
+    {
+     "t": "Carta de motivação",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "trento",
+   "nome": "Univ. de Trento (CEILS)",
+   "cidade": "Trento",
+   "curso": "Comparative, European and International Legal Studies – Direito comparado, europeu e internacional (bacharelado em inglês, 3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 4500,
+   "taxaUE": 2400,
+   "vidaMes": 850,
+   "inscricao": 0,
+   "link": "https://international.unitn.it/node/7401",
+   "notas": "Pública. Para não-UE, a taxa depende da nota no processo seletivo: de €1.000 a €6.000/ano, e nota 90–100 = isenção total (valor no app é estimativa do meio). Teste de admissão online em inglês. Só 10 vagas para não-UE que moram fora. Custo de vida: ~€700–1.000/mês.",
+   "prazos": [
+    {
+     "t": "Inscrição não-UE (em 2026 foi até 4/mar — confirmar)",
+     "d": "2027-03-04",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "IELTS Academic",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    },
+    {
+     "t": "Histórico da Positivo",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "padova",
+   "nome": "Univ. de Padova (PPE)",
+   "cidade": "Pádua",
+   "curso": "Philosophy, Politics and Economics – filosofia, política e economia (bacharelado em inglês, 3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 2790,
+   "taxaUE": 2790,
+   "vidaMes": 900,
+   "inscricao": 60,
+   "link": "https://www.unipd.it/en/study-english",
+   "notas": "Pública. Taxa fixa não-UE (grupo A, 2026/27) de €2.790 — confirmar o grupo do Brasil. Taxa de inscrição €60. Bolsas de excelência: €8.000/ano + isenção da taxa. NÃO aceita Duolingo; pede B2 (IELTS ok). Verificar se o curso exige o teste CEnT-S. Custo de vida é estimativa.",
+   "prazos": [
+    {
+     "t": "Inscrição não-UE em apply.unipd.it (7/jan a 7/mar)",
+     "d": "2027-03-07",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "IELTS Academic (B2)",
+     "f": false
+    },
+    {
+     "t": "Currículo em inglês",
+     "f": false
+    },
+    {
+     "t": "Carta de motivação em inglês",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "sapienza",
+   "nome": "Sapienza",
+   "cidade": "Roma",
+   "curso": "Global Humanities – humanas e ciências sociais com visão global (bacharelado em inglês, 3 anos)",
+   "status": "Pesquisando",
+   "taxaNaoUE": 1500,
+   "taxaUE": 2821,
+   "vidaMes": 1100,
+   "inscricao": 45,
+   "link": "https://www.uniroma1.it/en/pagina/international-admissions-2026-2027",
+   "notas": "Pública. A Sapienza cobra €300–1.500/ano conforme o país de residência (valor no app é o teto — confirmar para o Brasil); portais citam €2.821 para quem paga a taxa cheia. Pré-seleção online desde dezembro; teste de inglês online. Taxa do teste: €45. Custo de vida em Roma é estimativa.",
+   "prazos": [
+    {
+     "t": "Pré-seleção não-UE (em 2026: até 15/mai — confirmar)",
+     "d": "2027-05-15",
+     "f": false
+    }
+   ],
+   "docs": [
+    {
+     "t": "IELTS Academic",
+     "f": false
+    },
+    {
+     "t": "Diploma e histórico do ensino médio",
+     "f": false
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "t": "Passagem só de ida",
+   "eur": 700
+  },
+  {
+   "t": "Traduções juramentadas + apostilamento",
+   "eur": 700
+  },
+  {
+   "t": "Visto de estudo (taxa)",
+   "eur": 50
+  },
+  {
+   "t": "Permesso di soggiorno",
+   "eur": 120
+  },
+  {
+   "t": "Seguro saúde (1º ano)",
+   "eur": 150
+  },
+  {
+   "t": "Caução do aluguel (1–2 meses)",
+   "eur": 1200
+  }
+ ],
+ "gerais": [
+  {
+   "t": "Passaporte válido",
+   "f": true
+  },
+  {
+   "t": "Declaração de Valor (DOV) ou comparabilidade CIMEA do ensino médio",
+   "f": false
+  },
+  {
+   "t": "Diploma e histórico do ensino médio apostilados",
+   "f": true
+  },
+  {
+   "t": "Traduções juramentadas para o italiano",
+   "f": true
+  },
+  {
+   "t": "Certificado de idioma (inglês/italiano)",
+   "f": false
+  },
+  {
+   "t": "Pré-inscrição no Universitaly (só se precisar de visto)",
+   "f": false
+  },
+  {
+   "t": "Comprovante de meios financeiros (valor mínimo anual do MUR)",
+   "f": false
+  },
+  {
+   "t": "Codice fiscale",
+   "f": false
+  },
+  {
+   "t": "Seguro saúde válido na Itália",
+   "f": false
+  },
+  {
+   "t": "Moradia reservada",
+   "f": false
+  }
+ ],
+ "prazosGerais": [
+  {
+   "t": "Simulado gratuito do IELTS (ver se já está perto de 6.0)",
+   "d": "2026-12-20",
+   "f": false
+  },
+  {
+   "t": "Fazer o IELTS Academic no computador (meta 6.5) — se o simulado for bem, marcar logo que o cartão virar",
+   "d": "2026-12-30",
+   "f": false
+  }
+ ],
+ "dolar": 5.58,
+ "dolarData": "01/12/2026",
+ "dataVisto": "2027-06-30",
+ "cenarios": [
+  {
+   "nome": "🟢 Melhor: pública em inglês + DSU",
+   "eur": 13100,
+   "desc": "€10.180 exigidos no visto + €2.920 de mudança. A DSU (~€7.171/ano + refeições, às vezes moradia e isenção de taxa) cobre boa parte do ano a partir de dezembro."
+  },
+  {
+   "nome": "🟡 COMMA com bolsa UCSC, sem DSU",
+   "eur": 22320,
+   "desc": "€5.600 de taxa + 12 meses em Milão (~€13.800) + €2.920 de mudança."
+  },
+  {
+   "nome": "🔴 COMMA sem bolsa e sem DSU",
+   "eur": 26070,
+   "desc": "€9.350 de taxa + ~€13.800 de vida em Milão + €2.920 de mudança."
+  },
+  {
+   "nome": "🔴 IED sem bolsa e sem DSU",
+   "eur": 35620,
+   "desc": "€18.900 de taxa + ~€13.800 de vida em Milão + €2.920 de mudança."
+  }
+ ],
+ "reservas": []
+}
